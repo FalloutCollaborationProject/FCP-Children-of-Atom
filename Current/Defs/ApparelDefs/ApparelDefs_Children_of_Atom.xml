@@ -108,6 +108,7 @@
 				<li>FCP_Children_of_Atom_Combat</li>
 			</tags>
 			<canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+			<canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
 		</apparel>
 		<tradeTags>
 			<li>ExoticMisc</li>
