@@ -12,6 +12,7 @@
 		<label>robes of Atom</label>
 		<description>Heavy, tattered robes marked with radiation symbols and prayers. Provides minimal protection but carries profound spiritual significance to the Children of Atom. The robes are stained with radioactive dust and glow faintly in the dark.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>3</Crafting>
 			</skillRequirements>

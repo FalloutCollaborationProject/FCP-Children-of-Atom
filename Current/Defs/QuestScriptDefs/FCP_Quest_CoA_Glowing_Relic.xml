@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_CoA_Glowing_Relic</defName>
+        <label>glowing relic</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>200</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>

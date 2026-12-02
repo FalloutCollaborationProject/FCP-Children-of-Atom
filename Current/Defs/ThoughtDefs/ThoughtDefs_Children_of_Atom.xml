@@ -13,7 +13,7 @@
 		<stages>
 			<li>
 				<label>lukewarm in the faith</label>
-				<description>{0} treats Atom's gift like something to be studied at arm's length instead of lived. Their caution insults everything I've given to the Glow.</description>
+				<description>They treat Atom's gift like something to be studied at arm's length instead of lived. Their caution insults everything I've given to the Glow.</description>
 				<baseOpinionOffset>-10</baseOpinionOffset>
 			</li>
 		</stages>
@@ -29,7 +29,7 @@
 		<stages>
 			<li>
 				<label>reckless fanatic</label>
-				<description>{0} throws themselves at the Glow without a shred of caution and calls it devotion. It's not faith, it's carelessness with extra steps.</description>
+				<description>They throw themselves at the Glow without a shred of caution and call it devotion. It's not faith, it's carelessness with extra steps.</description>
 				<baseOpinionOffset>-10</baseOpinionOffset>
 			</li>
 		</stages>
